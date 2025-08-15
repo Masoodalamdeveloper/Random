@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SMtraders Login Form</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: url(Images/istockphoto-1133924836-612x612.jpg) no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-box {
+            background: rgba(8, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 10px;
+            width: 300px;
+            text-align: center;
+            color: rgb(245, 242, 242);
+        }
+
+        .login-box h2 {
+            margin-bottom: 20px;
+        }
+
+        .login-box input[type="text"], 
+        .login-box input[type="text"],
+        .login-box input[type="email"],
+        .login-box input[type="password"]
+        {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .login-box button {
+            width: 100%;
+            padding: 10px;
+            background: #ff0066;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .login-box a {
+            color: #ddd;
+            font-size: 12px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+        <div class="login-box">
+
+<h2>Rigester Now</h2>    
+               
+<form>
+
+<input type="text" id="fname" placeholder="First Name" width="100%" required><br>
+<input type="text" id="lname"placeholder="Last Name" width="100%"> <br>
+<input type="email"placeholder="Enter your Email Address" width="100%"><br>
+<input type="password"placeholder="Password" width="100%" required><br>
+<label for="fav_language">Preferred Language</label> <br>
+<input type="radio" id="html" name="fav_language" value="HTML"> <label for="html">HTML</label>    
+<input type="radio" id="css" name="fav_language" value="CSS"> <label for="css">CSS</label>    
+<input type="radio" id="javascript" name="fav_language" value="JavaScript"> <label for="javascript">JavaScript</label>
+                      
+
+
+                    <p></p>                
+                    
+                  <button type="submit">Rigester</button>                                       
+                   
+                    
+                    
+                </form>
+                
+            </fieldset>
+        </div> 
+</body>
+</html>
